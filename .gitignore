@@ -1,0 +1,49 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# 部署相关文件 (排除所有打包和部署输出)
+*.tar.gz
+*.zip
+*.sh.backup
+
+# Docker 相关备份文件
+*.backup
+docker-compose.yml.backup
+Dockerfile.simple
+
+# 部署文档 (保留README.md和核心文档，排除部署日志)
+DEPLOY_SUCCESS.md
+DEPLOY_README.md
+FINAL_DEPLOY.md
+MANUAL_DEPLOYMENT_STEPS.md
+QUICK_DEPLOY.txt
+REMOTE_DEPLOYMENT.md
+TEST_DEPLOYMENT.md
+DOCKER_DEPLOY.md
+DOCKER_TEST_REPORT.md
+ALARM_*.md
+
+# 临时文件
+lib/
